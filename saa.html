@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Helsingin ajankohtainen sää ja tuulitiedot.">
+  <title>Sää Helsingissä | Data &amp; arki</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="2">
+  <a class="skip" href="#main">Siirry sisältöön</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&#123; &#125;</span> Data &amp; arki</a>
+      <span class="course">Oppimistehtävä 4 · JSON</span>
+    </div>
+    <nav class="wrap nav" aria-label="Päävalikko">
+        <a href="index.html">Verkkosivustotekniikat</a>
+        <a href="pikkujoulu.html">Pikkujoulu</a>
+        <a href="saa.html" aria-current="page">Sää Helsingissä</a>
+        <a href="tapahtumat.html">Tapahtumat</a>
+        <a href="liikennekamera.html">Liikennekamera</a>
+        <a href="junat.html">Junat</a>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">03 / SÄÄ</p>
+      <h1 id="page-title">Sää Helsingissä</h1>
+      <p class="lead">Helsingin ajankohtainen sää ja tuulitiedot.</p>
+    </section>
+    <section aria-label="JSON-tiedot" class="data-section">
+      <div class="toolbar"><p id="status" role="status" aria-live="polite">Ladataan tietoja…</p><button id="refresh" type="button">Päivitä tiedot</button></div>
+      <div id="content" aria-busy="true"></div>
+      <noscript><p>Ota JavaScript käyttöön nähdäksesi JSON-tiedot.</p></noscript>
+      <p class="source">Tietolähde: <a id="source" href="https://api.open-meteo.com/v1/forecast?latitude=60.17&amp;longitude=24.94&amp;current_weather=true&amp;timezone=Europe%2FHelsinki">Open-Meteo</a></p>
+    </section>
+    <nav class="pager" aria-label="Sivujen selaus"><a href="pikkujoulu.html">← Pikkujoulu</a><a href="tapahtumat.html">Tapahtumat →</a></nav>
+  </main>
+  <footer class="site-footer"><div class="wrap">Data &amp; arki <span>Verkkosivustotekniikat · 2026</span></div></footer>
+</body>
+</html>
